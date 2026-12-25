@@ -19,7 +19,7 @@ a{color:#3498db;text-decoration:none}
 <body>
 <div class="container">
 <h1>Privacy Policy</h1>
-<p class="meta">Petfolio · revised 2026-12-23</p>
+<p class="meta">Petfolio · revised 2026-12-24</p>
 <p>This page says plainly what data the Petfolio app handles, why, where it is stored and what you can do about it. No legalese.</p>
 <h2>1. Who we are</h2>
 <p>The controller of your personal data is the owner of the Petfolio app. For anything to do with your data, write to support@getpetfolio.app.</p>
@@ -30,37 +30,39 @@ a{color:#3498db;text-decoration:none}
 <p>Your diary and health record entries, including the free text of your notes, and the photos attached to them.</p>
 <p>Consents: what you accepted and when, with the version date of the document.</p>
 <p>Internal counters of your requests to Churchill, so we can apply the usage limits.</p>
-<p>Anonymous usage statistics, described in detail in section 7.</p>
+<p>Usage statistics, described in detail in section 7.</p>
 <p>We do not collect your location, your contacts or advertising identifiers, and we show no ads.</p>
 <h2>3. Why we process it, and on what legal basis</h2>
 <p>To make the app work and to sync your entries between your devices. Legal basis: performance of our contract with you, that is, the Terms of Service.</p>
 <p>So that Churchill can answer questions about your pet. Same basis: it is one of the features of the app you signed up for. Churchill may appear in the app later: while he is not in the app, nothing is sent to Anthropic.</p>
 <p>To send you news and tips – only if you opted in to the newsletter. Legal basis: your consent. It is off by default, no email arrives without it, and you can withdraw it with a single toggle at any time.</p>
-<p>To understand which parts of the app are actually used. Legal basis: our legitimate interest in improving the app. The data is anonymous, it is never matched to accounts, and you can switch the collection off in the settings – see section 7.</p>
+<p>To understand which parts of the app are actually used. Legal basis: our legitimate interest in improving the app. The statistics contain no email address and no account identifier, we do not match them against accounts, and you can switch the collection off in the settings – see section 7.</p>
 <h2>4. Where the data lives</h2>
 <p>In the Supabase cloud, in a data centre in the European Union: Frankfurt, Germany. Access is restricted row by row inside the database itself, so each person only ever sees their own rows.</p>
 <p>A copy of your diary is also kept on your device – that is why the app works offline.</p>
 <h2>5. International transfers</h2>
-<p>Storage stays in the European Union. Questions to Churchill are processed by Anthropic (USA), which runs the large language model Claude.</p>
-<p>Anthropic is contractually bound, under its data processing agreement, to protect the data it receives to the same standard as in the European Union.</p>
+<p>Storage stays in the European Union. Questions to Churchill are processed by Anthropic (USA), which runs the large language model Claude. Usage statistics are processed by Amplitude (USA): what they include and what they do not is described in section 7.</p>
+<p>Anthropic and Amplitude are contractually bound, each under its data processing agreement, to protect the data they receive to the same standard as in the European Union.</p>
 <p>What goes to Anthropic: the text of your question, a short summary of your pet – species, name, recent diary entries, a digest of the health record – and a photo, but only the one you attached to the question yourself. Other pictures from your gallery and your diary are not sent.</p>
 <p>What does not go: your email address, your password, your account identifier, payment details.</p>
 <p>Before sending, we automatically strip phone numbers, email addresses, links and nicknames out of the text.</p>
 <p>Still, a request: please don't write personal data about people in your notes – neither yours nor anyone else's. No feature of the app needs it.</p>
 <h2>6. Who else gets the data</h2>
-<p>Nobody. We do not sell your data and we do not share it for advertising. Our infrastructure providers – the cloud hosting, the sending of service emails and the processing of questions to Churchill – handle the data only to the extent needed to run the service, and only on our instructions.</p>
+<p>Nobody. We do not sell your data and we do not share it for advertising. Our service providers – the cloud hosting, the sending of service emails, the usage statistics and the processing of questions to Churchill – handle the data only to the extent needed to run the service, and only on our instructions.</p>
 <p>Service emails, such as the code to reset your password, are sent by Brevo (France, European Union). Brevo receives only your email address and the text of the email.</p>
+<p>Usage statistics are processed by Amplitude (USA). Amplitude receives only what is listed in section 7: no email address, no diary entries and no photos.</p>
 <h2>7. Usage statistics</h2>
-<p>To understand which parts of the app people use, we collect anonymous statistics: which screens were opened, which actions were performed, which kinds of entries were created. Technical failures of the app go into the same statistics: the kind of error, taken from a fixed list (for example, "no network" or "database failure"), and the screen it happened on. This is how we learn about breakages nobody would otherwise report to us. Each device gets a random installation identifier that the app generates itself. That identifier is tied neither to your email address nor to your account.</p>
-<p>What never goes into the statistics: the contents of your diary notes, the text of questions to Churchill and his answers, photos, diagnoses, medication names and dosages, your pet's name and breed, your email address, search queries, location and advertising identifiers. The error message itself and its technical details are not sent either – only the kind of error from the list.</p>
-<p>Each event carries a technical envelope: the time of the event, the platform (iOS or Android), the app build version, the event schema version, a random identifier of the app session, and an internal counter of events that did not fit into the device's memory. The session identifier is there to tell one visit from another; it is created anew if you come back after more than half an hour, and it has no link to your account. While events are waiting to be sent, it is stored alongside them in the device's memory.</p>
-<p>We round the time of each event down to the hour, on purpose. An exact timestamp together with the installation identifier would make it possible to line the statistics up against the records in an account; rounding makes that impossible, because everyone who used the app in a given hour lands in the same bucket. Neither an email address nor an account identifier appears in the statistics at all, and we do not match them against accounts.</p>
-<p>We pass the statistics to nobody: they are stored in the same database as the rest of the app's data, and no external analytics services are used.</p>
-<p>Retention. The events themselves live 30 days and are then deleted; what remains is daily numeric summaries with no identifiers, and those are kept indefinitely. A device activity map lives separately: the installation identifier plus marks saying "on this day the app was opened, on that day the diary was used". It exists to show whether people come back after weeks and months, and it is kept for up to 400 days from the last appearance, after which it is deleted together with the identifier itself.</p>
-<p>You can switch the collection off with the "Anonymous usage statistics" toggle under Settings → Legal &amp; data. Turning it off stops the collection immediately.</p>
-<p>When you delete your account or a diary without an account, that device's statistics are deleted along with it. To know which rows to delete, the app attaches the installation identifier to the deletion request; afterwards the identifier is wiped from the device too, and anything collected but not yet sent is deleted as well, not sent later.</p>
+<p>To understand which parts of the app people use, we collect statistics: which screens were opened, which actions were performed, which kinds of entries were created. Technical failures of the app go into the same statistics: the kind of error, taken from a fixed list (for example, "no network" or "database failure"), and the screen it happened on. This is how we learn about breakages nobody would otherwise report to us. Each device gets a random installation identifier that the app generates itself. We do not link it to your email address or your account.</p>
+<p>What never goes into the statistics: the contents of your diary notes, the text of questions to Churchill and his answers, photos, diagnoses, medication names and dosages, your pet's name and breed, your email address, your account identifier, search queries, your IP address, location and advertising identifiers. The error message itself and its technical details are not sent either – only the kind of error from the list.</p>
+<p>Each event is sent together with: the time of the event, the platform (iOS or Android), the make and model of the phone, the system version, the language, the versions of the app and of the statistics module, the number of the app session, the species of your pet (cat or dog) and whether notifications are on. The session number is there to tell one visit from another; a new one starts if you come back after more than half an hour. While events are waiting to be sent, they are stored in the device's memory.</p>
+<p>The time of each event is sent exactly: without it we cannot see the order in which people use the app. With an exact time and the installation identifier it is possible in principle to line the statistics up against the records in an account. We do not do this.</p>
+<p>Amplitude processes the statistics on our instructions, on servers in the USA. We do not sell them or use them for advertising.</p>
+<p>Retention. Events are kept in Amplitude for up to 2 years and are then deleted.</p>
+<p>Versions of the app before 1.2.0 send statistics not to Amplitude but to our own database in the European Union, with the time of each event rounded down to the hour. There, the events themselves are kept for 30 days, the marks of the days on which the app was used for up to 400 days from the last appearance, and daily numeric summaries with no identifiers indefinitely.</p>
+<p>You can switch the collection off with the "Anonymous usage statistics" toggle under Settings → Legal &amp; data. No new events are collected after that. Anything collected earlier and not yet sent may still go out while the app is open, or later if you switch the statistics back on.</p>
+<p>When you delete your account or a diary without an account, the app replaces the installation identifier with a new one. Events that have already reached Amplitude are not erased by this: they are kept until their retention period ends. Events that have not been sent yet may go out under the previous identifier. The statistics of this device in our own database, left from versions before 1.2.0, are deleted along with it: for that, the app attaches the previous installation identifier to the deletion request.</p>
 <h2>8. How long we keep data</h2>
-<p>For as long as you use the app. If nobody signs in for 3 years, we delete the cloud copy: profile, diary, health record, reports and photos. The copy on your phone stays – it goes when you delete the app.</p>
+<p>For as long as you use the app. If nobody signs in for 3 years, we delete the cloud copy: profile, diary, health record, reports and photos. The copy on your phone stays – it goes when you delete the app. If you log out, the diary is removed from the phone and stays in the cloud.</p>
 <p>A diary without an account is kept on the server for a shorter time. If the app has not been opened for 30 days while online, we delete the server copy of the diary together with its photos. The diary on your phone stays, and the next time the app is opened online its copy goes back to the server.</p>
 <p>When you delete a record, its photos are removed straight away, both from the phone and from the cloud. The record itself becomes a contentless "deleted" marker: it exists so the deletion reaches your other devices, lives 180 days and then disappears for good.</p>
 <h2>9. Your rights</h2>
@@ -73,12 +75,12 @@ a{color:#3498db;text-decoration:none}
 <p>If you think we handled your data wrongly, please write to us first – it is the fastest route. You also have the right to complain to the data protection supervisory authority of the country where you live or work.</p>
 <h2>10. California residents</h2>
 <p>We do not sell your personal information and we do not share it for cross-context behavioural advertising. We have not done so in the past twelve months, and we do not do it with the data of minors either.</p>
-<p>The categories of personal information we collect are the ones listed in section 2: your email address and password if you create an account, the content you create in the app, the record of your consents, internal request counters and anonymous usage statistics. Why we collect them is in section 3, how long we keep them is in sections 7 and 8, and who else touches them is in sections 5 and 6.</p>
+<p>The categories of personal information we collect are the ones listed in section 2: your email address and password if you create an account, the content you create in the app, the record of your consents, internal request counters and usage statistics. Why we collect them is in section 3, how long we keep them is in sections 7 and 8, and who else touches them is in sections 5 and 6.</p>
 <p>The rights in section 9 – to know, to get a copy, to have data corrected, to have it deleted – are available to you on the same terms, and we will not treat you any differently for using them. Write to support@getpetfolio.app.</p>
 <h2>11. Age</h2>
 <p>The app is intended for people aged 16 or older. If you are under 16, please do not use it and do not create an account. We do not knowingly collect data from children.</p>
 <h2>12. Changes</h2>
-<p>The current version is 2026-12-23. It is always available in the app and at the public link. The version date in the document itself is how you can tell that the text has changed.</p>
+<p>The current version is 2026-12-24. It is always available in the app and at the public link. The version date in the document itself is how you can tell that the text has changed.</p>
 <p class="meta"><a href="./">All Petfolio documents</a></p>
 </div>
 </body>
